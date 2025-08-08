@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Product Page</title>
+    <style>
+        /* General body and typography styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1f618d;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header and navigation styles */
+        header {
+            background-color: #fff;
+            padding: 1rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #555;
+            margin-left: 1.5rem;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #007bff;
+        }
+
+        /* Main product container layout */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Product image and thumbnail styles */
+        .product-image {
+            flex: 1;
+            min-width: 300px;
+            margin-right: 2rem;
+            position: relative;
+        }
+
+        .product-image img:first-child {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .thumbnail-images {
+            display: flex;
+            gap: 10px;
+        }
+
+        .thumbnail-images img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 4px;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: border-color 0.3s ease;
+        }
+
+        .thumbnail-images img:hover {
+            border-color: #007bff;
+        }
+
+        /* Product details and form styles */
+        .product-details {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .product-title {
+            font-size: 2.5rem;
+            margin-top: 0;
+            color: #222;
+        }
+
+        .product-price {
+            font-size: 1.8rem;
+            color: #b12704;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-description {
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .size-selector {
+            margin-bottom: 1.5rem;
+        }
+
+        #size {
+            padding: 0.75rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+            width: 100%;
+            max-width: 200px;
+        }
+
+        .add-to-cart-btn {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #0056b3;
+        }
+
+        /* Footer styles */
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #333;
+            color: #f4f4f4;
+            margin-top: 2rem;
+        }
+
+        /* Responsive design for smaller screens */
+        @media (max-width: 768px) {
+            .product-container {
+                flex-direction: column;
+            }
+
+            .product-image {
+                margin-right: 0;
+                margin-bottom: 2rem;
+            }
+
+            nav {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Shop</a>
+            <a href="#">Contact</a>
+            <a href="#">::</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="product-container">
+            <div class="product-images">
+                <img src="https://via.placeholder.com/400" alt="Product Image">
+                <div class="thumbnail-images">
+                    <img src="https://via.placeholder.com/100" alt="Thumbnail 1">
+                    <img src="https://via.placeholder.com/100" alt="Thumbnail 2">
+                    <img src="https://via.placeholder.com/100" alt="Thumbnail 3">
+                    <img sec="ankit123.avif"alt="thumbnail 4">
+
+            <div class="product-details">
+                <h1 class="product-title">Stylish T-Shirt pvt company</h1> 
+                
+                <p class="product-price">$25.00 $10 $50 </p>
+                <p class="product-description">
+                    This "Experience the difference with our luxury T-shirt, crafted for those who appreciate superior quality.
+                     We use only ultra-soft, breathable Pima cotton, known for its exceptional durability and feel. The clean,
+                     minimalist design and impeccable stitching make this tee a timeless classic that will last for years. 
+                    It’s the perfect foundation for any outfit, offering a subtle touch of elegance and comfort. Invest in quality and elevate your basics. Add to your collection now!"
+                </p>
+
+                <form action="#" method="post">
+                    <div class="size-selector">
+                        <label for="size">Choose a size:</label>
+                        <select name="size" id="size">
+                            <option value="small">Small</option>
+                            <option value="medium">Medium</option>
+                            <option value="large">Large</option>
+                            <option value="xlarge">X-Large</option>
+                        </select>
+                    </div>
+                    <br><br>
+                    <select name="city">
+                        <option value="dilhi">dilhi</option>
+                        <option value="panjab">panjab</option>
+                        <option value="muzaffarpur">muzaffarpur</option>
+                        <option value="minapur">minapur</option>
+                    </select>
+
+                    <button type="submit" class="add-to-cart-btn">Add to Cart</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My E-commerce Store. All Rights Reserved.</p>
+    </footer>
+<form>
+    
+</form>
+</body>
+</html>
